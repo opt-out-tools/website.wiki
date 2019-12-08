@@ -3,3 +3,4 @@
 - https://harassmap.org/en/
 - https://www.takebackthetech.net/
 - https://worldbrain.io/
+- https://pt.slideshare.net/SessionsEvents/caroline-sinders-online-harassment-researcher-wikimedia-at-the-ai-conference-2017
