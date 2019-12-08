@@ -1,0 +1,5 @@
+- IndieWeb
+- https://iheartmob.org/
+- https://harassmap.org/en/
+- https://www.takebackthetech.net/
+- https://worldbrain.io/
